@@ -7,11 +7,9 @@ Sube a la carpeta principal del dominio:
 La carpeta "fuente" es el código editable: no hay que subirla.
 
 ANTES DE PUBLICAR
-1. Aviso legal: falta el número de inscripción de la cooperativa en el Registro
-   de Cooperativas de Galicia. En aviso-legal.html busca "FALTA EL NÚMERO".
-2. Email: en las páginas legales sale f@malvamediacion.com. Si Renovagal va a
+1. Email: en las páginas legales sale f@malvamediacion.com. Si Renovagal va a
    tener otro, busca y reemplaza en los tres archivos.
-3. Prueba en ordenador y en móvil que "Enviar por WhatsApp" abre el chat con el
+2. Prueba en ordenador y en móvil que "Enviar por WhatsApp" abre el chat con el
    619 529 990.
 
 La web no usa cookies ni estadísticas, así que no lleva aviso de cookies.
