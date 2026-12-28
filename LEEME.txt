@@ -1,0 +1,22 @@
+WEB DE RENOVAGAL
+
+SUBIRLA
+Sube a la carpeta principal del dominio:
+  index.html, aviso-legal.html, privacidad.html, cookies.html y la carpeta assets
+  (con todo lo que lleva dentro). No necesita base de datos ni nada instalado.
+La carpeta "fuente" es el código editable: no hay que subirla.
+
+ANTES DE PUBLICAR
+1. Aviso legal: falta el número de inscripción de la cooperativa en el Registro
+   de Cooperativas de Galicia. En aviso-legal.html busca "FALTA EL NÚMERO".
+2. Email: en las páginas legales sale f@malvamediacion.com. Si Renovagal va a
+   tener otro, busca y reemplaza en los tres archivos.
+3. Prueba en ordenador y en móvil que "Enviar por WhatsApp" abre el chat con el
+   619 529 990.
+
+La web no usa cookies ni estadísticas, así que no lleva aviso de cookies.
+Si más adelante se añade Google Analytics o similar, hará falta el aviso y
+actualizar cookies.html y privacidad.html.
+
+Para cambiar la escena 3D: npm i three@0.170.0 esbuild
+npx esbuild fuente/escena.js --bundle --minify --format=iife --outfile=assets/escena.js
